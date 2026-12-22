@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Avyay Banquets, Manikonda: homepage concept by KOVIRA Design</title>
+<meta name="description" content="Unofficial homepage concept for Avyay Banquets, Manikonda, Hyderabad. Designed by KOVIRA Design.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#06171a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2306171a'/%3E%3Cpath d='M8 25 16 7l8 18M11 19h10' fill='none' stroke='%23d8bd8c' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preload" href="bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#plan">Skip to the date enquiry</a>
+<header class="top">
+  <a class="name" href="#home">Avyay Banquets</a>
+  <nav aria-label="Main"><a href="#spaces">Spaces</a><a href="#plan">Plan</a><a href="#functions">Functions</a><a href="#visit">Visit</a></nav>
+  <a class="tel" href="tel:+918297576666">82975 76666</a>
+</header>
+
+<main id="home">
+<section class="open" aria-label="Avyay Banquets">
+  <div class="open-pin">
+    <img class="open-still" src="img/hall.webp" alt="" width="1984" height="1560">
+    <div class="open-title"><h1><span>Avyay</span> <span>Banquets</span></h1></div>
+    <canvas id="journey" aria-hidden="true"></canvas>
+    <div class="open-text">
+      <p>Halls for weddings, receptions and events in Manikonda, Hyderabad</p>
+      <a class="btn" href="#plan">Enquire about a date</a>
+    </div>
+    <p class="cap cap-a">Come in</p>
+    <p class="cap cap-b">The stage in full flower</p>
+  </div>
+</section>
+
+<section class="spaces" id="spaces" aria-labelledby="sp-h">
+  <h2 id="sp-h" class="words">Two floors of halls for weddings and events on Lanco Hills Road</h2>
+  <figure class="sp-a"><div class="pop"><div class="mask"><img src="img/seating.webp" width="1700" height="1090" alt="Rows of cushioned gold chairs behind teal velvet sofas" loading="lazy"></div><img class="pop-top" src="img/c-velvet.webp" alt="" width="1700" height="1090" loading="lazy"></div><figcaption>Seating, with velvet sofas in the front row</figcaption></figure>
+  <figure class="sp-b"><div class="mask arch"><img src="img/arrival.webp" width="836" height="1540" alt="The lobby, with tall arched wall panels lit from behind" loading="lazy"></div><figcaption>The lobby your guests walk through</figcaption></figure>
+  <figure class="sp-c"><div class="mask"><img src="img/crystal.webp" width="500" height="570" alt="Clear and aqua crystals of the lobby chandelier" loading="lazy"></div><figcaption>The lobby chandelier</figcaption></figure>
+</section>
+
+<section class="plan" id="plan" aria-labelledby="plan-h">
+  <div class="scene">
+    <img class="scene-still" src="img/hall.webp" alt="" loading="lazy">
+    <canvas id="hall3d" aria-hidden="true" data-backdrop="img/backdrop.webp"></canvas>
+    <p class="scene-note" id="sceneNote" role="status"></p>
+  </div>
+  <div class="plan-in">
+    <div class="plan-head">
+      <h2 id="plan-h">How many guests are you expecting?</h2>
+      <p>Set the number and see the hall fill. Then send your details on WhatsApp.</p>
+    </div>
+    <form class="ask" id="ask" novalidate>
+      <div class="f guests">
+        <label for="g">Guests</label><output for="g" id="gOut">300</output>
+        <input type="range" id="g" min="50" max="900" step="50" value="300" aria-describedby="gHelp">
+        <p class="help" id="gHelp"></p>
+      </div>
+      <fieldset class="f"><legend>Function</legend><div class="opts">
+        <label><input type="radio" name="fn" value="Wedding"><span>Wedding</span></label>
+        <label><input type="radio" name="fn" value="Reception" checked><span>Reception</span></label>
+        <label><input type="radio" name="fn" value="Birthday"><span>Birthday</span></label>
+        <label><input type="radio" name="fn" value="Corporate event"><span>Corporate</span></label>
+        <label><input type="radio" name="fn" value="Other function"><span>Other</span></label></div></fieldset>
+      <fieldset class="f"><legend>Seating</legend><div class="opts">
+        <label><input type="radio" name="st" value="rows" checked><span>Rows</span></label>
+        <label><input type="radio" name="st" value="tables"><span>Round tables</span></label></div></fieldset>
+      <div class="f date"><label for="d">Date</label><input type="date" id="d" aria-describedby="dHelp"><p class="help" id="dHelp">Not fixed yet? Leave this empty.</p></div>
+      <div class="f send"><p class="lab" id="msgL">Your message</p><p class="msg" id="msg" aria-labelledby="msgL"></p>
+        <div class="send-row"><a class="btn" id="wa" href="https://wa.me/918297576666" target="_blank" rel="noopener">Continue on WhatsApp</a><button type="button" class="link" id="copy">Copy message</button></div>
+        <p class="help" id="sent" role="status"></p></div>
+    </form>
+    <p class="fine">The 3D view is an impression, not a floor plan. The venue confirms the hall, the capacity and the date.</p>
+  </div>
+</section>
+
+<section class="halls" id="halls" aria-labelledby="halls-h">
+  <div class="halls-pin">
+    <canvas id="count" aria-hidden="true"></canvas>
+    <div class="halls-head"><h2 id="halls-h">Choose a hall by guest count</h2>
+    <p><span class="gl">Each crystal stands for one guest. </span>Seated numbers come from a listing site. The venue still has to confirm each one.</p></div>
+    <ul>
+      <li class="on"><a href="#plan" data-g="100"><b>100</b><span>Smallest hall</span><em>To be confirmed</em><u>See 100 guests in 3D</u></a></li>
+      <li><a href="#plan" data-g="300"><b>300</b><span>Two halls this size</span><em>To be confirmed</em><u>See 300 guests in 3D</u></a></li>
+      <li><a href="#plan" data-g="600"><b>600</b><span>Largest hall</span><em>To be confirmed</em><u>See 600 guests in 3D</u></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fns" id="functions" aria-labelledby="fns-h">
+  <h2 id="fns-h" class="vh">Functions held here</h2>
+  <div class="fns-pin"><div class="track">
+    <article class="fn fn-1"><div class="mask"><img src="img/wall.webp" width="500" height="620" alt="Flower wall, roses and a candle stand on the stage" loading="lazy"></div><h3>Weddings</h3><img class="front" src="img/c-sofa.webp" width="670" height="450" alt="Carved gold and blush sofa" loading="lazy"><a class="go" href="#plan" data-fn="Wedding" data-g="600">Plan a wedding</a></article>
+    <article class="fn fn-2"><div class="mask"><img src="img/stage.webp" width="1600" height="954" alt="The full stage inside a frame of flowers" loading="lazy"></div><h3>Receptions</h3><img class="front" src="img/c-bed.webp" width="2000" height="333" alt="" loading="lazy"><a class="go" href="#plan" data-fn="Reception" data-g="300">Plan a reception</a></article>
+    <article class="fn fn-3"><div class="mask"><img src="img/tables.webp" width="900" height="600" alt="Round tables with blue and ivory cloth" loading="lazy"></div><h3>Birthdays</h3><a class="go" href="#plan" data-fn="Birthday" data-g="100">Plan a birthday</a></article>
+    <article class="fn fn-4"><div class="mask"><img src="img/rows.webp" width="1034" height="1080" alt="Rows of gold and cushioned chairs" loading="lazy"></div><h3>Corporate</h3><img class="front" src="img/c-teal.webp" width="870" height="775" alt="" loading="lazy"><a class="go" href="#plan" data-fn="Corporate event" data-g="150">Plan an event</a></article>
+  </div></div>
+</section>
+
+<section class="more" aria-label="Services and questions">
+  <div class="team"><h2>Arranged for you</h2>
+    <ul><li>Event planning</li><li>Catering</li><li>Decor and design</li><li>Sound and screens</li><li>Coordination on the day</li></ul></div>
+  <div class="qs"><h2>Before you book</h2>
+    <details open><summary>Is there parking?</summary><p>A listing site mentions valet parking. <em>Venue to confirm the number of cars.</em></p></details>
+    <details><summary>Can we bring our own caterer?</summary><p>A listing site says outside caterers are allowed. <em>Venue to confirm.</em></p></details>
+    <details><summary>Can we use our own decorator?</summary><p>A listing site says outside decorators are allowed. <em>Venue to confirm.</em></p></details>
+    <details><summary>Are there changing rooms?</summary><p>A listing site mentions two air-conditioned rooms. <em>Venue to confirm.</em></p></details></div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="gate" aria-hidden="true"><div class="gate-pin"><img src="img/hall.webp" alt="" width="1984" height="1560" loading="lazy"></div></div>
+  <div class="visit-in">
+  <h2 id="visit-h">Come and see the halls</h2>
+  <address>2nd and 4th floor, next to Bharat Petroleum, Lanco Hills Road, Manikonda, Hyderabad 500089</address>
+  <p class="rate">Rated 4.6 on Google from 691 reviews<small>Checked 22 December 2026</small></p>
+  <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Avyay+Banquets+and+Conference+Center+Manikonda" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+918297576666">Call 82975 76666</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <p><a href="mailto:avyay.banquets@gmail.com">avyay.banquets@gmail.com</a></p>
+  <p>Homepage concept by KOVIRA Design, not commissioned by or connected with Avyay Banquets. Photos are from the venue’s own website, color graded for this concept, and need the owner’s permission before any live use. A guest’s name and photo on a hall poster were removed. Sofas and flowers were cut out of those photos for the layered scenes.</p>
+</footer>
+<p class="concept">Unofficial concept by KOVIRA Design, not the venue’s site</p>
+<div class="dock"><a href="tel:+918297576666">Call</a><a class="dock-w" href="#plan">Enquire about a date</a></div>
+<script src="app.js" defer></script>
+</body>
+</html>
